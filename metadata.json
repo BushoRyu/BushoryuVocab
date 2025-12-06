@@ -1,0 +1,5 @@
+{
+  "name": "ぶしょーりゅうの英単語",
+  "description": "Generates a structured CSV file for English vocabulary learning based on the 'Teppeki' method using Gemini AI.",
+  "requestFramePermissions": []
+}
